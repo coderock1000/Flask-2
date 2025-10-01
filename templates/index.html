@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Leap Year Checker</title>
+</head>
+
+<body style="font-family: Arial; text-align: center; margin-top: 50px;">
+    <h2>Leap Year Checker</h2>
+    <form method="POST">
+        <input type="number" name="year" placeholder="Enter a year" required>
+        <button type="submit">Check</button>
+    </form>
+    {% if result is not none %}
+    <h3>{{ result }}</h3>
+    {% endif %}
+</body>
+
+</html>
